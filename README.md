@@ -70,7 +70,7 @@ Ce qui est important pour ce public :
 
 - Diagramme des mécaniques ou phases de jeu (phases, conditions de transition, victoire et défaite) :
 
-<img width="668" height="914" alt="image" src="https://github.com/user-attachments/assets/b88d655b-92af-40d5-8ab1-0f662c962b14" /> <img width="635" height="910" alt="image" src="https://github.com/user-attachments/assets/ea1d9a21-3519-4165-a18a-8656159d1f5d" />
+<img width="665" height="911" alt="image" src="https://github.com/user-attachments/assets/11148db7-f0e5-406d-9bf3-1c43f5183aa6" /> <img width="635" height="910" alt="image" src="https://github.com/user-attachments/assets/ea1d9a21-3519-4165-a18a-8656159d1f5d" />
 
 
 
