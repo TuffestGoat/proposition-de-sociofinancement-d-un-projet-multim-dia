@@ -64,7 +64,8 @@ Ce qui est important pour ce public :
 
 - Croquis de l'interface (écran principal, HUD, menu) :
 
-<img width="413" height="287" alt="image" src="https://github.com/user-attachments/assets/cc5d73d9-ca20-409d-b33c-a5b23720c4a7" />
+<img width="391" height="271" alt="image" src="https://github.com/user-attachments/assets/4c3a43f4-e21a-4764-9d94-d0c95a04f027" />
+
 
 
 - Diagramme des mécaniques ou phases de jeu (phases, conditions de transition, victoire et défaite) :
