@@ -50,7 +50,8 @@ Ce qui est important pour ce public :
 
 ## 3. La direction artistique (moodboard)
 
-Insérez l'image ici
+<img width="510" height="281" alt="image" src="https://github.com/user-attachments/assets/7e79dc21-4c5e-4295-8db5-833278385f03" />
+
 
 - Style visuel (pixel art, 2D dessiné, 3D, etc.) et pourquoi il convient au jeu : ...
 - Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : ...
@@ -63,11 +64,14 @@ Insérez l'image ici
 
 - Croquis de l'interface (écran principal, HUD, menu) :
 
-Insérez l'image ici
+<img width="413" height="287" alt="image" src="https://github.com/user-attachments/assets/cc5d73d9-ca20-409d-b33c-a5b23720c4a7" />
+
 
 - Diagramme des mécaniques ou phases de jeu (phases, conditions de transition, victoire et défaite) :
 
-Insérez l'image ici
+<img width="668" height="914" alt="image" src="https://github.com/user-attachments/assets/b88d655b-92af-40d5-8ab1-0f662c962b14" /> <img width="635" height="910" alt="image" src="https://github.com/user-attachments/assets/ea1d9a21-3519-4165-a18a-8656159d1f5d" />
+
+
 
 ## 5. Le plan de développement
 
@@ -112,9 +116,9 @@ Insérez l'image ici
 
 | Palier | Récompense |
 |---|---|
-| 1 | ... |
-| 2 | ... |
-| 3 | ... |
+| 1 | progression de l'histoire |
+| 2 | obtenir des skins dans monde ouvert |
+| 3 | plusieurs fins disponibles |
 
 - Promotion de la campagne (1 stratégie) : ... (pourquoi elle rejoint le public cible : ...)
 
