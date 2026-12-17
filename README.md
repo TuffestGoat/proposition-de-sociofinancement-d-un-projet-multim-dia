@@ -17,8 +17,8 @@ Ce qui est important pour ce public :
 
 | Jeu comparable | Ses forces | Ses faiblesses | Ce qui nous distingue |
 |---|---|---|---|
-| jeu | forcebhsw | hahal | imbetter |
-| ... | ... | ... | ... |
+| red dead redemption| jeu réaliste et histoire intérréssante | hahal | les étapes de jeux, le mien a divers styles, plusieurs types de défis |
+| Pico Park | amusant et simple | très facile à énerver les gens |  les étapes de jeux, le mien a divers styles, plusieurs types de défis |
 
 ## 2. Le concept
 
