@@ -9,16 +9,16 @@ Phrase choc :
 
 ### Le public cible
 
-Nommer le public cible (ex. : les joueurs de 16 à 25 ans qui aiment les jeux de plateforme difficiles) : ceci vise les gens entre 18 et 40 qui aiment les jeux vidéos sur l'enjeu psychologique du personnage avec des défis variés à résoudre/accomplir (casse-têtes, calcules, parkour)
+Nommer le public cible (ex. : les joueurs de 16 à 25 ans qui aiment les jeux de plateforme difficiles) : ceci vise les gens entre 18 et 40 qui aiment les jeux vidéos sur l'enjeu psychologique du personnage lié à la découverte de son existante numérique avec des défis variés à résoudre/accomplir (casse-têtes, calcules, parkour, énigmes, etc)
 
 Ce qui est important pour ce public :
-L'importance au public dépicter est dans la variété de modes de jeux à chaque niveau découvert. Le but est d'envisager la prochaine étape après avoir réussie. Chaque niveau porte son importance dans l'expérience et l'histoire progressé du joueur. Celui-ci cherche d'avantage à connaître l'arrière plan du personnage qu'il joue (le joueur lui même) et s'amuse à tester plusieurs variations de jeux dans le même univers.
+L'importance au public dépicter est dans la variété de modes de jeux à chaque niveau découvert. Le but est d'envisager la prochaine étape après l'avoir réussie. Chaque niveau porte son importance dans l'expérience et l'histoire du joueur. Celui-ci recherche d'avantage à connaître l'arrière-plan du personnage qu'il joue (le joueur lui même) et s'amuse à tester plusieurs variations de défis dans le même univers.
 
 ### La concurrence
 
 | Jeu comparable | Ses forces | Ses faiblesses | Ce qui nous distingue |
 |---|---|---|---|
-| red dead redemption| jeu réaliste et histoire intérréssante | rythme lent | les étapes de jeux, le mien a divers styles, plusieurs types de défis |
+| red dead redemption| jeu réaliste et histoire intérréssante | rythme lent, certains bugs ne sont pas corrigés| les étapes de jeux, le mien a divers styles, plusieurs types de défis |
 | Pico Park | amusant et simple | très facile à énerver les gens |  les étapes de jeux, le mien a divers styles, plusieurs types de défis |
 
 ## 2. Le concept
