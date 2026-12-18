@@ -12,6 +12,7 @@ Phrase choc :
 Nommer le public cible (ex. : les joueurs de 16 à 25 ans qui aiment les jeux de plateforme difficiles) : ceci vise les gens entre 18 et 40 qui aiment les jeux vidéos sur l'enjeu psychologique du personnage avec des défis variés à résoudre/accomplir (casse-têtes, calcules, parkour)
 
 Ce qui est important pour ce public :
+L'importance au public dépicter est dans la variété de modes de jeux à chaque niveau découvert. Le but est d'envisager la prochaine étape après avoir réussie 
 
 ### La concurrence
 
