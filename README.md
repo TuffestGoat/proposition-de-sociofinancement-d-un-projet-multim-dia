@@ -32,18 +32,18 @@ L'importance au public dépicter est dans la variété de modes de jeux à chaqu
 
 <!-- Au minimum 4 éléments présentés : au moins fun, flow, mécaniques ou boucle/phases de jeu, agentivité ou narration -->
 
-- **Le fun** (source de plaisir pour ce type de joueur, sans utiliser le mot fun) : fun.
+- **Le fun** (source de plaisir pour ce type de joueur, sans utiliser le mot fun) : La source de plaisir principal provient de la variété du contenu, le joeur recherche de nouvelles expériences. Alors dans l'encadrement g
 - **Le flow** (comment le défi s'équilibre avec les capacités du joueur) : cela ce basera dans l'intrigue de vouloir en apprendre d'avantage à propos du monde qui entour le joueur, avec les divers défis qui ce poserons durant l'aventure.
 - **Les mécaniques** :
-    - Objectif, condition de victoire, condition de défaite : dépendament des choix du joueur au cours des étapes différent fins ce présenterons, par exemples: le joueur n'intéragis pas avec aucun npc = fin 
+    - Objectif, condition de victoire, condition de défaite : dépendament des choix du joueur au cours des étapes différent fins ce présenterons, par exemples: le joueur n'intéragis pas avec aucun npc = type de fin 
     - Mécanique cœur : ...
     - Mécanique secondaire : ...
 - **La boucle et les phases de jeu** :
-    - Boucle (action → rétroaction → récompense) : ...
+    - Boucle (action → rétroaction → récompense) : différent types de fins
     - Phase 1 : ... (transition : ...)
     - Phase 2 : ... (transition : ...)
 - **L'agentivité** (quels choix significatifs a le joueur ?) : ...
-- **La narration** (personnage, désir, besoin, lien avec la mécanique cœur) : ...
+- **La narration** (personnage, désir, besoin, lien avec la mécanique cœur) : 
 
 ### En quoi le concept répond aux attentes du public
 
