@@ -2,7 +2,7 @@
 
 Phrase choc : L'univers en soi n'est pas votre réalité, mais une vie numérique que vous expériencé.
 
-- Type de projet : jeu vidéo
+- Type de projet : jeux vidéo
 - Auteur : Kyana Berthier
 
 ## 1. L'analyse des besoins
@@ -34,27 +34,27 @@ L'importance au public dépicter est dans la variété de modes de jeux à chaqu
 
 - **Le fun** (source de plaisir pour ce type de joueur, sans utiliser le mot fun) : La source de plaisir principal provient de la variété du contenu, le joueur recherche de nouvelles expériences. Alors, dans l'encadrement du jeu vidéo celui-ci trouve plusieurs défis à participer à chaque niveau.
 - **Le flow** (comment le défi s'équilibre avec les capacités du joueur) : Les défis varis de chaque niveau. Visuellement les niveau deviennes moins détailler graphiquement mais la difficulté augmente. C'est ce qui rend le jeu intriguant, on penserait qu'un jeu avec de l'imagerie plus simple serait plus facile mais dans ce cas particulier non. Au début le flow du contenu prend seulement les capacités d'interactions du joueur et leur compréhension à suivre l'histoire, vers la fin cela devient plus technique et les niveaux auront besoin d'une pensé plus avancé et l'habilité de résoudre des énigmes.
-- **Les mécaniques** :
+- **Les mécaniques** : vers les premiers niveau le joueur serait en troisième personne, avec possibilité d'interaction et prendre des objets. Vers le milieu cela se présente plus simple avec des mécaniques de base connues comme W pour sauter et D avancer(dans un plan de vue de côté) vers la fin cela deviendrait plus un screen interactif. C'est à dire, avec le curseur le joueur n'aurait qu'à cliquer où c'est possible sur l'écran, l'enjeu est plus dans la réflexion les derniers niveaux.
     - Objectif, condition de victoire, condition de défaite : dépendament des choix du joueur au cours des étapes différent fins ce présenterons, par exemples: le joueur n'intéragis pas avec aucun npc = type de fin 
     - Mécanique cœur : ...
     - Mécanique secondaire : ...
 - **La boucle et les phases de jeu** :
-    - Boucle (action → rétroaction → récompense) : différent types de fins
+    - Boucle (action → rétroaction → récompense) : 
     - Phase 1 : ... (transition : ...)
     - Phase 2 : ... (transition : ...)
 - **L'agentivité** (quels choix significatifs a le joueur ?) : ...
-- **La narration** (personnage, désir, besoin, lien avec la mécanique cœur) : 
+- **La narration** (personnage, désir, besoin, lien avec la mécanique cœur) : Le personnage vous représente, alors le joueur est dans le jeu en soi. de tout de même, le personnage à sa propre personnalité qui divers selon les choix du joueur à travers les parties. Le désir principal est de connaître la vérité sur son monde, et comprendre pourquoi peu à peu leur à l'entours sembles changer, pourquoi certains personnages ont les mêmes dialogues répétitifs jusqu'au point de reconnaître la vérité. 
 
 ### En quoi le concept répond aux attentes du public
 
-...
+Ce concept rejoint le publique ciblé grâce à la popularité du contenu dont on s'inspire dessus, des jeux comme Breath of the Wild Zelda et Limbo ont gagner énormément de popularité envers la génération qu'on souhaite rejoindre. En ce basant sur leur réussite, notre contenu ayant aussi divers possibilités avec une histoire intéressante et plusieurs défis disponibles correspond aux attentes de ce jeune publiques. La nouveauté du jeu, avec un peu de ressemblance avec ce qui est populaire sans être trompeur, ayant son originalité peut gagner la curiosité de beaucoup de personnes.
 
 ## 3. La direction artistique (moodboard)
 
 <img width="510" height="281" alt="image" src="https://github.com/user-attachments/assets/7e79dc21-4c5e-4295-8db5-833278385f03" />
 
 
-- Style visuel (pixel art, 2D dessiné, 3D, etc.) et pourquoi il convient au jeu : ...
+- Style visuel (pixel art, 2D dessiné, 3D, etc.) et pourquoi il convient au jeu : Presque tous les styles seront utilisé, visuellement on veut dépicter la réalisation du personnage de sa réalité virtuelle dans l'imagerie du contenu. Venant d'un monde ouvert réaliste jusqu'à un arrière-plan qui ressemble simplement qu'à du codage. Alors pixel art, dessins 2D et 3D, animation 2D et 3D, réalisme, semi-réalisme, simple, styler et un peu de contraste sombre.
 - Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : ...
     - Quel est le lien avec le projet? ...
 - Typographies (au moins 2 graisses, pour le titre et l'interface) : ...
