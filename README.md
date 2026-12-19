@@ -40,9 +40,9 @@ L'importance au public dépicter est dans la variété de modes de jeux à chaqu
     - Mécanique secondaire : ...
 - **La boucle et les phases de jeu** :
     - Boucle (action → rétroaction → récompense) : 
-    - Phase 1 : ... (transition : ...)
-    - Phase 2 : ... (transition : ...)
-- **L'agentivité** (quels choix significatifs a le joueur ?) : ...
+    - Phase 1 : Le joueur découvre un monde ouvert avec plusieurs possibilitéset pleins d'interaction avec les npcs (transition : de peu à peu cette magie disparaît lorsque le personnage termine par découvrir sont existence inexistante)
+    - Phase 2 : Lorsque le joueur finis un bon montant de séries de défis celui à la chnace de découvrir les secrets cachés dans les phases de jeux (transition : plusieurs fin seront disponiblesdépendament des choix commisdu joueur et les activités activés pour arriver envers ce point spécifique)
+- **L'agentivité** (quels choix significatifs a le joueur ?) : leur interactions avec les npcs peuvent varié leur fin drastiquement, comme faire le choix d'interagir avec personne ou demander les bonnes questions/choisir les bons dialogues. Les défis réussis et le temps dépenser sur les niveaux on aussi un effet sur l'histoire et la fin démontrer.
 - **La narration** (personnage, désir, besoin, lien avec la mécanique cœur) : Le personnage vous représente, alors le joueur est dans le jeu en soi. de tout de même, le personnage à sa propre personnalité qui divers selon les choix du joueur à travers les parties. Le désir principal est de connaître la vérité sur son monde, et comprendre pourquoi peu à peu leur à l'entours sembles changer, pourquoi certains personnages ont les mêmes dialogues répétitifs jusqu'au point de reconnaître la vérité. 
 
 ### En quoi le concept répond aux attentes du public
@@ -55,11 +55,11 @@ Ce concept rejoint le publique ciblé grâce à la popularité du contenu dont o
 
 
 - Style visuel (pixel art, 2D dessiné, 3D, etc.) et pourquoi il convient au jeu : Presque tous les styles seront utilisé, visuellement on veut dépicter la réalisation du personnage de sa réalité virtuelle dans l'imagerie du contenu. Venant d'un monde ouvert réaliste jusqu'à un arrière-plan qui ressemble simplement qu'à du codage. Alors pixel art, dessins 2D et 3D, animation 2D et 3D, réalisme, semi-réalisme, simple, styler et un peu de contraste sombre.
-- Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : ...
-    - Quel est le lien avec le projet? ...
-- Typographies (au moins 2 graisses, pour le titre et l'interface) : ...
-    - Quel est le lien avec le projet? ...
-- Ambiance sonore et musique : ...
+- Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : palette normal et réaliste pour les premiers niveaux, après un le palette chaude avec des couleurs qui ressosrtes puis des palettes qui nous semble techniques, et froides avec une ambience plus sombre vers la fin.
+    - Quel est le lien avec le projet? Les palettes choisit entre en jeux avec l'illustration démontrer pour faire ressentir au joueur les émotions senti par le personnage en soi.
+- Typographies (au moins 2 graisses, pour le titre et l'interface) : Typographie 
+    - Quel est le lien avec le projet? Le titre est plus asthétique, attirant le joueur avec un style qui ne représente pas nécessairement le contenue du jeu en tout
+- Ambiance sonore et musique : ambiance sombre et questionnante avec du contenu sonore, technique et électronique pour définir lorsque l'action est en place. 
 
 ## 4. La maquette
 
@@ -111,8 +111,8 @@ Ce concept rejoint le publique ciblé grâce à la popularité du contenu dont o
 
 ### Les risques
 
-- Risque 1 : ... (solution : ...)
-- Risque 2 : ... (solution : ...)
+- Risque 1 : énormément de dépense avec la variation de styles qui vont être dépicte r(solution : mettre des abonementset des extras disponibles aux joueurs pour acheter, ainsicela financeraitle projet)
+- Risque 2 : plusieursbugs possible dans les niveaux différents (solution : envisager les bugs puis employé des testeurs pour vérifier les étapes du jeu)
 
 ## 6. Le plan de financement
 
