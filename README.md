@@ -18,8 +18,8 @@ L'importance au public dépicter est dans la variété de modes de jeux à chaqu
 
 | Jeu comparable | Ses forces | Ses faiblesses | Ce qui nous distingue |
 |---|---|---|---|
-| red dead redemption| jeu réaliste, plusieurs interactions possibles et divers chemins possibles pour le personnage lorsqu'il fait des choix(comme tué un npc spécific ou choisir de ne pas aider un certain groupe) et une histoire très intérréssante, | rythme lent, certains bugs ne sont pas corrigés| le mien a divers styles, plusieurs types de défis |
-| Pico Park | amusant et simple | très facile à énerver les gen, assez répétitif|  les étapes de jeux, le mien a divers styles, non répétitif |
+| Red Dead Redemption| jeu réaliste, plusieurs interactions possibles et divers chemins possibles pour le personnage lorsqu'il fait des choix(comme tué un npc spécifique ou choisir de ne pas aider un certain groupe) et une histoire très intéressante, | rythme lent, certains bugs ne sont pas corrigés| mon jeu portes plusieurs styles différents dépicter, de plus, l'histoire est aussi intéressante sans prendre autant de temps au joueur pour aller à la prochaine étape |
+| Pico Park | style de jeu amusant, plusieurs défis disponibles à vous qui deviennent assez complexe. Jeux pour plusieurs joueur en même temps avec un style simple et attirant | très facile à énerver les gens, assez répétitif et pas possible de jouer sans avoir au moins un autre joueur avec toi|  comme avant, on présente plusieurs styles différents dans la même espérience, le personnage à de la personalité et une histoire dévellopper est en jeu dans le contenu aussi. |
 
 ## 2. Le concept
 
