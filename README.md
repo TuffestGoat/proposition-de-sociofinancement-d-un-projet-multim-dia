@@ -36,10 +36,10 @@ L'importance au public dépicter est dans la variété de modes de jeux à chaqu
 - **Le flow** (comment le défi s'équilibre avec les capacités du joueur) : Les défis varis de chaque niveau. Visuellement les niveau deviennes moins détailler graphiquement mais la difficulté augmente. C'est ce qui rend le jeu intriguant, on penserait qu'un jeu avec de l'imagerie plus simple serait plus facile mais dans ce cas particulier non. Au début le flow du contenu prend seulement les capacités d'interactions du joueur et leur compréhension à suivre l'histoire, vers la fin cela devient plus technique et les niveaux auront besoin d'une pensé plus avancé et l'habilité de résoudre des énigmes.
 - **Les mécaniques** : vers les premiers niveau le joueur serait en troisième personne, avec possibilité d'interaction et prendre des objets. Vers le milieu cela se présente plus simple avec des mécaniques de base connues comme W pour sauter et D avancer(dans un plan de vue de côté) vers la fin cela deviendrait plus un screen interactif. C'est à dire, avec le curseur le joueur n'aurait qu'à cliquer où c'est possible sur l'écran, l'enjeu est plus dans la réflexion les derniers niveaux.
     - Objectif, condition de victoire, condition de défaite : dépendament des choix du joueur au cours des étapes différent fins ce présenterons, par exemples: le joueur n'intéragis pas avec aucun npc = type de fin 
-    - Mécanique cœur : ...
-    - Mécanique secondaire : ...
+    - Mécanique cœur : déplacement varié avec les niveaux enjeu
+    - Mécanique secondaire : le joueur expérience pkusieurs formes de mécaniques en phase de jeu vidéo, comme W pour sauter puis S s'accroupir. Vs Les mécaniques d'un jeu standard 3 vue avec la possibilité d'interaction.
 - **La boucle et les phases de jeu** :
-    - Boucle (action → rétroaction → récompense) : 
+    - Boucle (action → rétroaction → récompense) : Pas de boucle, la récompense est l'histoire, et quelque possibilités de plus avec des abonements et l'option de skins disponibles aux premiers niveaux.
     - Phase 1 : Le joueur découvre un monde ouvert avec plusieurs possibilitéset pleins d'interaction avec les npcs (transition : de peu à peu cette magie disparaît lorsque le personnage termine par découvrir sont existence inexistante)
     - Phase 2 : Lorsque le joueur finis un bon montant de séries de défis celui à la chnace de découvrir les secrets cachés dans les phases de jeux (transition : plusieurs fin seront disponiblesdépendament des choix commisdu joueur et les activités activés pour arriver envers ce point spécifique)
 - **L'agentivité** (quels choix significatifs a le joueur ?) : leur interactions avec les npcs peuvent varié leur fin drastiquement, comme faire le choix d'interagir avec personne ou demander les bonnes questions/choisir les bons dialogues. Les défis réussis et le temps dépenser sur les niveaux on aussi un effet sur l'histoire et la fin démontrer.
@@ -69,7 +69,7 @@ Ce concept rejoint le publique ciblé grâce à la popularité du contenu dont o
 
 
 
-- Diagramme des mécaniques ou phases de jeu (phases, conditions de transition, victoire et défaite) :
+- Diagramme des mécaniques ou phases de jeu (phases, conditions de transition, victoire et défaite) : 10 phase de jeux ou la difficulté augmente à chaque niveaux, certaines conditions s'appliquent selon l'étape, exemple le joueur peut découvrir certaines fins où secret si celui-ci intérragi avec les npcs. Les fins varies, il n'y a pas de réel victoires ou défaites. Les fins on leur propre résonnement, puis ce n'est pas possible pour le joueur de mourrir dans cet univers.
 
 <img width="665" height="911" alt="image" src="https://github.com/user-attachments/assets/11148db7-f0e5-406d-9bf3-1c43f5183aa6" /> <img width="635" height="910" alt="image" src="https://github.com/user-attachments/assets/ea1d9a21-3519-4165-a18a-8656159d1f5d" />
 
@@ -79,35 +79,35 @@ Ce concept rejoint le publique ciblé grâce à la popularité du contenu dont o
 
 ### Préproduction
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
-- Intervenants : ...
-- Livrable de fin de phase : ...
+- Tâche : story boarder
+- Tâche : programmeurs codage
+- Tâche : intervenant d'idées
+- Intervenants : Nintendo
+- Livrable de fin de phase : tous les niveaux sont programmer et dépicter avec l'imagerie présenter avant le commencement de la création
 
 ### Production
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
-- Intervenants : ...
-- Livrable de fin de phase : ...
+- Tâche : directeur d'histoire 
+- Tâche : programmeurs 2
+- Tâche : animateurs 2D et 3D
+- Intervenants : Nintendo
+- Livrable de fin de phase : tous les monde/étapes sont terminés puis l'histoire est en fin de phase
 
 ### Postproduction
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
-- Intervenants : ...
-- Livrable de fin de phase : ...
+- Tâche : délivreur de contenu
+- Tâche : responsable de la publication 
+- Tâche : dirigeant des annonces 
+- Intervenants :Nintendo
+- Livrable de fin de phase : publication sur les réseaux sociaux 
 
 ### Opération
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
-- Intervenants : ...
-- Livrable (ou mesure de succès) : ...
+- Tâche : testeurs
+- Tâche : finalistes
+- Tâche : vérificateurs
+- Intervenants : Nintendo
+- Livrable (ou mesure de succès) : tous les étapes du contenu marche et l'histoire est mise en place puis il ne reste presque plus de bugs ( les gens réussissent toujours à en trouver)
 
 ### Les risques
 
