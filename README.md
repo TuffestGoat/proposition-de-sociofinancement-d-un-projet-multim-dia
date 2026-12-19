@@ -122,7 +122,7 @@ Ce concept rejoint le publique ciblé grâce à la popularité du contenu dont o
 | 2 | obtenir des skins dans monde ouvert |
 | 3 | plusieurs fins disponibles |
 
-- Promotion de la campagne (1 stratégie) : ... (pourquoi elle rejoint le public cible : ...)
+- Promotion de la campagne (1 stratégie) : réseaux sociaux (pourquoi elle rejoint le public cible : la générationdu publiquecible est reconnue pour leur temps sur les réseaux sociaux, l'avantageest leur système d'influence, alors si cela rejoin des gens populaires cela encourageras d'avantageles jeunes à participer au jeu)
 
 ## 7. La conclusion
 
