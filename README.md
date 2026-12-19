@@ -1,6 +1,6 @@
 # existance simulé
 
-Phrase choc : 
+Phrase choc : L'univers en soi n'est pas votre réalité, mais une vie numérique que vous expériencé.
 
 - Type de projet : jeu vidéo
 - Auteur : Kyana Berthier
@@ -23,7 +23,7 @@ L'importance au public dépicter est dans la variété de modes de jeux à chaqu
 
 ## 2. Le concept
 
-- Catégorie et genre : 
+- Catégorie et genre : action, combat, plateformes, aventure narrative, réflexion, casse-têtes
 - Plateforme(s) : 10
 - Le concept en une phrase (un personnage, un objectif, un obstacle) : Le protagoniste réalise peu à peu à travers les niveaux que la réalité est virtuel et que leur monde n'est qu'un concept numérique.
 - Durée d'une partie et rejouabilité (pourquoi recommencer ?) : La durée dépend du joueur, donc, environ 25 minutes à 1 heure. De plus, il y aurait plusieurs fins possibles dépendamment des choix du joueur, la fin d'acceptance, de la folie, de la tristesse et de la revenge. Par exemple, le premier niveau serait un monde ouvert. De nombreux npcs vont être disponibles pour intéragir avec, puis si le protagoniste intéragit avec un npc spécifique et pose la bonne question ou choisit le bon sujet, vers la fin, le personnage finira par accepter sa réalité. De suite, grâce à cette acceptante, celui-ci retournera dans le premier niveau et vivras le reste de leur vie numérique dans un monde ouvert.
