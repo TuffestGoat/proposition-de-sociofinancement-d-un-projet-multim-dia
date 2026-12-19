@@ -18,7 +18,7 @@ L'importance au public dépicter est dans la variété de modes de jeux à chaqu
 
 | Jeu comparable | Ses forces | Ses faiblesses | Ce qui nous distingue |
 |---|---|---|---|
-| red dead redemption| jeu réaliste, plusieurs interactions possibles et divers chemin possible pour le personnage lorsqu'il fait des choix(comme tué un npc spécific ou choisir de ne pas aider un certain groupe) et une histoire très intérréssante, | rythme lent, certains bugs ne sont pas corrigés| le mien a divers styles, plusieurs types de défis |
+| red dead redemption| jeu réaliste, plusieurs interactions possibles et divers chemins possibles pour le personnage lorsqu'il fait des choix(comme tué un npc spécific ou choisir de ne pas aider un certain groupe) et une histoire très intérréssante, | rythme lent, certains bugs ne sont pas corrigés| le mien a divers styles, plusieurs types de défis |
 | Pico Park | amusant et simple | très facile à énerver les gen, assez répétitif|  les étapes de jeux, le mien a divers styles, non répétitif |
 
 ## 2. Le concept
@@ -32,8 +32,8 @@ L'importance au public dépicter est dans la variété de modes de jeux à chaqu
 
 <!-- Au minimum 4 éléments présentés : au moins fun, flow, mécaniques ou boucle/phases de jeu, agentivité ou narration -->
 
-- **Le fun** (source de plaisir pour ce type de joueur, sans utiliser le mot fun) : La source de plaisir principal provient de la variété du contenu, le joeur recherche de nouvelles expériences. Alors dans l'encadrement g
-- **Le flow** (comment le défi s'équilibre avec les capacités du joueur) : cela ce basera dans l'intrigue de vouloir en apprendre d'avantage à propos du monde qui entour le joueur, avec les divers défis qui ce poserons durant l'aventure.
+- **Le fun** (source de plaisir pour ce type de joueur, sans utiliser le mot fun) : La source de plaisir principal provient de la variété du contenu, le joueur recherche de nouvelles expériences. Alors, dans l'encadrement du jeu vidéo celui-ci trouve plusieurs défis à participer à chaque niveau.
+- **Le flow** (comment le défi s'équilibre avec les capacités du joueur) : Les défis varis de chaque niveau. Visuellement les niveau deviennes moins détailler graphiquement mais la difficulté augmente. C'est ce qui rend le jeu intriguant, on penserait qu'un jeu avec de l'imagerie plus simple serait plus facile mais dans ce cas particulier non. Au début le flow du contenu prend seulement les capacités d'interactions du joueur et leur compréhension à suivre l'histoire, vers la fin cela devient plus technique et les niveaux auront besoin d'une pensé plus avancé et l'habilité de résoudre des énigmes.
 - **Les mécaniques** :
     - Objectif, condition de victoire, condition de défaite : dépendament des choix du joueur au cours des étapes différent fins ce présenterons, par exemples: le joueur n'intéragis pas avec aucun npc = type de fin 
     - Mécanique cœur : ...
@@ -126,12 +126,12 @@ L'importance au public dépicter est dans la variété de modes de jeux à chaqu
 
 ## 7. La conclusion
 
-- Ce qui rend le projet innovant : ...
-- Ce qui le distingue de la concurrence : ...
-- Pourquoi il pourrait attirer des contributeurs : ...
+- Ce qui rend le projet innovant : L'innovation reconnue du produit provient des possibilités présenter au joueur. celui-ci peut s'attendre à de nouvelles expériences complètement différents ayant l'impression d'avoir partie dans un autre jeu complètement. Cela encourage d'avantage le joueur à rechercher d'autres styles et enjeux, à ce demander ce qu'il l'attendra au prochain niveau.
+- Ce qui le distingue de la concurrence : Sa variété de contenus dans les défis présenters et les styles dépictés.
+- Pourquoi il pourrait attirer des contributeurs : Les jeux avec des enjeux psychologiques prennent beaucoup de popularité dans le publique ciblé, étant une génération influençable, celle si peut vendre leur produit à plusieurs personnes grâce aux réseaux sociaux. L'idée leur intéresse aussi grâce aux multiples étapes démontrés et l'originalité du contenu en soi, basé de même sur plusieurs jeux reconnues pour leur réputations positives.
 
 ## 8. Sources et crédits
 
-- « Titre de l'image », par ..., [Source](lien), [Licence](lien)
-- « Titre du son », par ..., [Source](lien), [Licence](lien)
-- Contenu généré par IA : outil et version, requête utilisée : ...
+- « moodboard », par Kyana, images inséré Red Dead Redemption, Fran Bow et Pico Park(source: google)
+- « écran principal », par Kyana(source, ibis paintX)
+- « exemples darw.io », parKyana(source, draw.io)
